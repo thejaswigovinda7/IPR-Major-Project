@@ -61,3 +61,21 @@ ehthumbs.db
 # Exclude raw datasets
 Datasets/**/raw*/
 Datasets/**/Raw*/
+# Exclude all raw-data directories under Datasets
+Datasets/**/*[Rr][Aa][Ww]*/
+
+# Credentials and private keys
+*.pem
+*.key
+*.pfx
+*.keystore
+credentials.json
+secrets.json
+service-account*.json
+
+# Database files and backups
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+
