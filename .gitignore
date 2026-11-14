@@ -20,6 +20,7 @@ build/
 .env
 .env.*
 !.env.example
+!**/.env.example
 
 # IDE and editor
 .vscode/
@@ -57,6 +58,11 @@ pytestdebug.log
 Thumbs.db
 Desktop.ini
 ehthumbs.db
+
+# Large local artifacts removed from Git history (keep local copies)
+/models/patent_tfidf.pkl
+/Datasets/Patents/models/patent_tfidf.pkl
+/Datasets/Patents/processed/patents_cleaned_2000.json
 
 # Exclude raw datasets
 Datasets/**/raw*/
