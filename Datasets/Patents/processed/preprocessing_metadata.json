@@ -1,0 +1,50 @@
+{
+  "total_records": 2000,
+  "input_file": "Datasets/raw/patents_2000.csv",
+  "output_csv": "Datasets/processed/patents_cleaned_2000.csv",
+  "output_json": "Datasets/processed/patents_cleaned_2000.json",
+  "columns": [
+    "application_number",
+    "publication_number",
+    "title",
+    "abstract",
+    "claims",
+    "full_description",
+    "filing_date",
+    "filing_year",
+    "filing_month",
+    "decision",
+    "main_cpc_label",
+    "cpc_section",
+    "cpc_section_title",
+    "cpc_class",
+    "cpc_subclass",
+    "title_abstract_combined",
+    "cleaned_combined_text",
+    "title_word_count",
+    "abstract_word_count",
+    "claims_word_count",
+    "description_word_count",
+    "total_patent_word_count"
+  ],
+  "avg_word_count_per_patent": 1046.66,
+  "decision_distribution": {
+    "REJECTED": 241,
+    "ACCEPTED": 733,
+    "PENDING": 1026
+  },
+  "cpc_section_distribution": {
+    "A": 326,
+    "H": 469,
+    "G": 310,
+    "E": 54,
+    "C": 330,
+    "B": 307,
+    "F": 185,
+    "D": 19
+  },
+  "filing_year_distribution": {
+    "2016": 2000
+  },
+  "created_at": "2026-08-20T21:06:43.069443"
+}

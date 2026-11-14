@@ -1,0 +1,63 @@
+
+# Python
+venv/
+.venv/
+IPR_venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and editor
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
+*.log.*
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.bak
+*.orig
+
+# Common tool caches
+.cache/
+.parcel-cache/
+.vite/
+
+# Generated test and type-checker artifacts
+.tox/
+.nox/
+coverage.xml
+nosetests.xml
+pytestdebug.log
+*.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# Exclude raw datasets
+Datasets/**/raw*/
+Datasets/**/Raw*/

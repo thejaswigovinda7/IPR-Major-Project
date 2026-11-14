@@ -1,0 +1,17 @@
+                 User's New IP
+                      ↓
+               Input Processing
+                      ↓
+          ┌───────────┼───────────┐
+          ↓           ↓           ↓
+       Patent      Trademark    Design
+       Dataset      Dataset     Dataset
+          ↓           ↓           ↓
+       NLP/ML      NLP/ML      Image/Text
+          └───────────┼───────────┘
+                      ↓
+              Conflict Detection
+                      ↓
+               Risk Assessment
+                      ↓
+                 Final Report
